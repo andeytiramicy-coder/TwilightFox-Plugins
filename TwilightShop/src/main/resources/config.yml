@@ -1,0 +1,48 @@
+starting-balance: 100.0
+currency-symbol: " ⛃"
+
+categories:
+  blocks:
+    title: "<gold><bold>Блоки и декор</bold></gold>"
+    icon: "BRICKS"
+    slot: 10
+    items:
+      - "OAK_LOG:16:32:12"
+      - "COBBLESTONE:32:16:4"
+      - "GLASS:16:24:8"
+      - "QUARTZ_BLOCK:16:96:32"
+      - "SEA_LANTERN:4:120:40"
+      - "SHROOMLIGHT:4:90:30"
+  ores:
+    title: "<aqua><bold>Руды и ресурсы</bold></aqua>"
+    icon: "DIAMOND"
+    slot: 12
+    items:
+      - "COAL:16:32:12"
+      - "IRON_INGOT:8:80:30"
+      - "GOLD_INGOT:8:120:45"
+      - "REDSTONE:16:48:16"
+      - "DIAMOND:1:250:100"
+      - "ANCIENT_DEBRIS:1:1200:450"
+  food:
+    title: "<green><bold>Ферма и еда</bold></green>"
+    icon: "GOLDEN_CARROT"
+    slot: 14
+    items:
+      - "COOKED_BEEF:8:40:15"
+      - "GOLDEN_CARROT:8:96:35"
+      - "WHEAT:16:24:10"
+      - "SWEET_BERRIES:16:20:8"
+      - "GLOW_BERRIES:8:36:14"
+      - "HONEY_BOTTLE:4:64:24"
+  artifacts:
+    title: "<light_purple><bold>Редкие артефакты</bold></light_purple>"
+    icon: "NETHER_STAR"
+    slot: 16
+    items:
+      - "ENDER_PEARL:4:140:50"
+      - "BLAZE_ROD:2:160:60"
+      - "EXPERIENCE_BOTTLE:8:120:40"
+      - "NAME_TAG:1:300:100"
+      - "TOTEM_OF_UNDYING:1:2500:800"
+      - "ELYTRA:1:8500:2500"

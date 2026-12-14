@@ -1,0 +1,42 @@
+# Build artifacts
+build/
+target/
+dist/
+out/
+*.jar
+
+# Gradle & Maven
+.gradle/
+.mvn/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+.venv/
+venv/
+__pycache__/
+.backups/
+logs/
+reports/
+tasks.txt
+PROJECT_CONTEXT.txt
+*.zip
+*.bak
+*.db
+node_modules/
+run.log
+*.uid
+all_code.txt
+ALL_CODE.txt
+study_code.txt
+xyita.html
+affff.html

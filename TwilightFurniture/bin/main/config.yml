@@ -1,0 +1,58 @@
+furniture:
+  wooden_chair:
+    name: "<gold>Деревянный стул</gold>"
+    material: "OAK_STAIRS"
+    custom-model-data: 1001
+    sittable: true
+    seat-offset-y: 0.45
+    scale: 1.0
+    shape: ["P  ", "PPP", "S S"]
+    ingredients:
+      P: "OAK_PLANKS"
+      S: "STICK"
+  dining_table:
+    name: "<yellow>Обеденный стол</yellow>"
+    material: "DARK_OAK_PRESSURE_PLATE"
+    custom-model-data: 1002
+    sittable: false
+    seat-offset-y: 0.0
+    scale: 1.25
+    shape: ["PPP", " S ", " S "]
+    ingredients:
+      P: "DARK_OAK_PLANKS"
+      S: "STICK"
+  desk_lamp:
+    name: "<aqua>Настольный светильник</aqua>"
+    material: "LANTERN"
+    custom-model-data: 1003
+    sittable: false
+    seat-offset-y: 0.0
+    scale: 0.85
+    shape: [" G ", " L ", " I "]
+    ingredients:
+      G: "GLOWSTONE_DUST"
+      L: "LANTERN"
+      I: "IRON_INGOT"
+  book_stand:
+    name: "<green>Книжная стойка</green>"
+    material: "LECTERN"
+    custom-model-data: 1004
+    sittable: false
+    seat-offset-y: 0.0
+    scale: 1.0
+    shape: ["BBB", " P ", " P "]
+    ingredients:
+      B: "BOOK"
+      P: "SPRUCE_PLANKS"
+  fox_throne:
+    name: "<gradient:#ff8800:#aa55ff><bold>Трон Сумеречного Лиса</bold></gradient>"
+    material: "CRIMSON_STAIRS"
+    custom-model-data: 1005
+    sittable: true
+    seat-offset-y: 0.5
+    scale: 1.2
+    shape: ["G G", "GCG", "N N"]
+    ingredients:
+      G: "GOLD_BLOCK"
+      C: "CRIMSON_PLANKS"
+      N: "NETHERITE_SCRAP"

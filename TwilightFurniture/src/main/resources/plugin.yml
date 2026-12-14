@@ -1,0 +1,26 @@
+name: TwilightFurniture
+version: 1.0.0
+main: ru.twilightfox.furniture.TwilightFurniturePlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Система крафта и размещения 3D-мебели
+
+commands:
+  furniture:
+    description: Управление и выдача 3D-мебели
+    usage: /furniture <give <игрок> <id>|list|reload>
+    permission: twilightfurniture.admin
+
+permissions:
+  twilightfurniture.use:
+    description: Право садиться на 3D-мебель
+    default: true
+  twilightfurniture.place:
+    description: Право устанавливать 3D-мебель
+    default: true
+  twilightfurniture.break:
+    description: Право ломать 3D-мебель
+    default: true
+  twilightfurniture.admin:
+    description: Полный доступ к администрированию 3D-мебели
+    default: op

@@ -1,0 +1,23 @@
+name: TwilightHub
+version: 1.0.0
+main: ru.twilightfox.hub.TwilightHubPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Единый навигационный хаб и энциклопедия рецептов TwilightFox
+
+commands:
+  menu:
+    description: Открыть главное меню сервера TwilightFox
+    aliases: [tw]
+    usage: /menu [compass|reload]
+  recipes:
+    description: Открыть энциклопедию крафтов и 3D-мебели
+    usage: /recipes
+  twilighthub:
+    description: Управление и перезагрузка плагина TwilightHub
+    aliases: [thub]
+    usage: /twilighthub reload
+
+permissions:
+  twilighthub.admin:
+    default: op

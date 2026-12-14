@@ -1,0 +1,16 @@
+race-crystal:
+  name: "<gradient:#ff55ff:#55ffff><bold>✦ Кристалл смены расы</bold></gradient>"
+  lore:
+    - "<gray>Древний артефакт перерождения.</gray>"
+    - "<yellow>Нажмите ПКМ, чтобы активировать смену расы.</yellow>"
+  command: "race gui {player}"
+  consume-on-use: true
+
+invisible-frame:
+  name: "<aqua>Невидимая рамка</aqua>"
+  glow-name: "<light_purple>Невидимая светящаяся рамка</light_purple>"
+
+light-block:
+  name: "<gold>Невидимый блок света</gold>"
+  craft-amount: 8
+  default-level: 15

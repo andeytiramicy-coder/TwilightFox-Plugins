@@ -1,0 +1,58 @@
+smithing:
+  enabled: true
+  max-temper-level: 5
+  catalyst: "NETHERITE_SCRAP"
+  damage-bonus-per-level: 1.5
+  armor-bonus-per-level: 1.0
+  xp-per-temper: 25
+
+alchemy:
+  enabled: true
+  duration-multiplier: 1.5
+  amplifier-boost-chance: 0.35
+  catalysts:
+    - "AMETHYST_SHARD"
+    - "ECHO_SHARD"
+    - "GLOW_BERRIES"
+    - "PRISMARINE_CRYSTALS"
+  xp-per-brew: 20
+
+enchanting:
+  enabled: true
+  gui-title: "<dark_purple>✦ Магический стол TwilightFox</dark_purple>"
+  enchants:
+    vampirism:
+      name: "<red>Вампиризм I</red>"
+      description: "<gray>Восстанавливает здоровье при ударе по врагу</gray>"
+      icon: "REDSTONE"
+      slot: 11
+      exp-levels: 10
+      lapis-cost: 8
+    autosmelt:
+      name: "<gold>Автоплавка I</gold>"
+      description: "<gray>Мгновенно переплавляет добытую руду</gray>"
+      icon: "BLAZE_POWDER"
+      slot: 12
+      exp-levels: 12
+      lapis-cost: 10
+    lumberjack:
+      name: "<green>Дровосек I</green>"
+      description: "<gray>Срубает ствол дерева целиком</gray>"
+      icon: "GOLDEN_AXE"
+      slot: 13
+      exp-levels: 15
+      lapis-cost: 12
+    swiftstep:
+      name: "<aqua>Скороход I</aqua>"
+      description: "<gray>Ускоряет бег владельца ботинок</gray>"
+      icon: "FEATHER"
+      slot: 14
+      exp-levels: 8
+      lapis-cost: 6
+    fireshield:
+      name: "<yellow>Огненный щит I</yellow>"
+      description: "<gray>Поджигает атакующего врага в ближнем бою</gray>"
+      icon: "MAGMA_CREAM"
+      slot: 15
+      exp-levels: 14
+      lapis-cost: 10

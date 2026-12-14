@@ -1,0 +1,16 @@
+name: TwilightArtifacts
+version: 1.0.0
+main: ru.twilightfox.artifacts.TwilightArtifactsPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Система уникальных артефактов сервера TwilightFox
+
+commands:
+  artifact:
+    description: Управление артефактами
+    usage: /artifact <give <игрок> <id>|list|reload>
+    permission: twilightartifacts.admin
+
+permissions:
+  twilightartifacts.admin:
+    default: op

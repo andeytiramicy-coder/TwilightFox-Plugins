@@ -1,0 +1,16 @@
+name: TwilightCrafts
+version: 1.0.0
+main: ru.twilightfox.crafts.TwilightCraftsPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Кастомные крафты невидимых рамок, блоков света и кристалла смены расы
+
+commands:
+  twcrafts:
+    description: Управление плагином TwilightCrafts
+    usage: /twcrafts <reload|give>
+    permission: twilightcrafts.admin
+
+permissions:
+  twilightcrafts.admin:
+    default: op

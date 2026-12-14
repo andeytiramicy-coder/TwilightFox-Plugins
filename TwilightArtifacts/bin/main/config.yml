@@ -1,0 +1,71 @@
+artifacts:
+  fox_amulet:
+    name: "<gradient:#ff8800:#aa55ff><bold>✦ Амулет Сумеречного Лиса</bold></gradient>"
+    material: "AMETHYST_SHARD"
+    lore:
+      - "<gray>Древний талисман духов сумеречного леса.</gray>"
+      - "<green>+20% Скорость | +2 Удача</green>"
+      - "<gold>ПКМ: Сумеречное зрение и невидимость (10с)</gold>"
+    attributes:
+      MOVEMENT_SPEED: 0.02
+      LUCK: 2.0
+    passive-effects:
+      - "NIGHT_VISION:0"
+    ability:
+      type: "FOX_VEIL"
+      cooldown: 30
+  titan_ring:
+    name: "<gold><bold>✦ Кольцо Титана</bold></gold>"
+    material: "GOLD_NUGGET"
+    lore:
+      - "<gray>Тяжёлый перстень древних великанов.</gray>"
+      - "<green>+6 Макс. здоровья | +3 Броня</green>"
+      - "<gold>ПКМ: Несокрушимость (Поглощение II и Сопротивление I на 12с)</gold>"
+    attributes:
+      MAX_HEALTH: 6.0
+      ARMOR: 3.0
+    passive-effects: []
+    ability:
+      type: "TITAN_GUARD"
+      cooldown: 40
+  shadow_cloak:
+    name: "<dark_purple><bold>✦ Плащ Теней</bold></dark_purple>"
+    material: "PHANTOM_MEMBRANE"
+    lore:
+      - "<gray>Соткан из теней ночного неба.</gray>"
+      - "<green>+15% Скорость | Плавное падение</green>"
+      - "<gold>ПКМ: Теневой скачок вперёд</gold>"
+    attributes:
+      MOVEMENT_SPEED: 0.015
+    passive-effects:
+      - "SLOW_FALLING:0"
+    ability:
+      type: "SHADOW_DASH"
+      cooldown: 15
+  sunset_blade:
+    name: "<red><bold>✦ Клинок Заката</bold></red>"
+    material: "NETHERITE_SWORD"
+    lore:
+      - "<gray>Меч, закалённый в последнем луче солнца.</gray>"
+      - "<green>+4 Урон атаки</green>"
+      - "<gold>ПКМ: Огненная волна (поджигает врагов вокруг)</gold>"
+    attributes:
+      ATTACK_DAMAGE: 4.0
+    passive-effects: []
+    ability:
+      type: "SUNSET_WAVE"
+      cooldown: 25
+  phoenix_heart:
+    name: "<light_purple><bold>✦ Сердце Феникса</bold></light_purple>"
+    material: "HEART_OF_THE_SEA"
+    lore:
+      - "<gray>Пылающий кристалл возрождения.</gray>"
+      - "<green>+4 Макс. здоровья | Огнестойкость</green>"
+      - "<gold>ПКМ: Пламенное исцеление (Регенерация II на 8с)</gold>"
+    attributes:
+      MAX_HEALTH: 4.0
+    passive-effects:
+      - "FIRE_RESISTANCE:0"
+    ability:
+      type: "PHOENIX_HEAL"
+      cooldown: 35

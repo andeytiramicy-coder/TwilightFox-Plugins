@@ -1,0 +1,33 @@
+auto-interval-minutes: 45
+world-name: "world"
+spawn-radius: 1500
+reward-commands:
+  - "eco give {player} 500"
+  - "give {player} diamond 5"
+
+koth:
+  x: 0.0
+  y: 80.0
+  z: 0.0
+  radius: 5.0
+  hold-seconds: 60
+
+boss:
+  name: "<dark_red><bold>☠ Хранитель Сумерек</bold></dark_red>"
+  health: 300.0
+  damage: 14.0
+
+smuggler:
+  unlock-seconds: 120
+
+gold-rush:
+  duration-seconds: 600
+
+chat-reaction:
+  duration-seconds: 60
+  words:
+    - "TwilightFox"
+    - "СумеречныйЛис"
+    - "ДревнийАртефакт"
+    - "ЗолотаяЛихорадка"
+    - "МагическийКристалл"

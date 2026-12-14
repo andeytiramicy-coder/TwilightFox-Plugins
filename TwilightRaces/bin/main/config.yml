@@ -1,0 +1,138 @@
+ability-cooldown-seconds: 40
+unlocked-wave: 1
+xp-per-level: 250
+max-level: 10
+
+races:
+  human:
+    wave: 1
+    name: "<white><bold>Человек</bold></white>"
+    icon: "TOTEM_OF_UNDYING"
+    lore:
+      - "<gray>Универсальный житель империи.</gray>"
+      - "<green>Пассивно: Удача I | Ур.5+: Регенерация I</green>"
+      - "<gold>Shift+F: Воодушевление (Регенерация II + Скорость)</gold>"
+    passives: ["LUCK:0"]
+    level5-passives: ["REGENERATION:0"]
+  elf:
+    wave: 1
+    name: "<green><bold>Лесной Эльф</bold></green>"
+    icon: "BOW"
+    lore:
+      - "<gray>Быстрый и ловкий стрелок лесов.</gray>"
+      - "<green>Пассивно: Скорость I | Ур.5+: Прыгучесть II</green>"
+      - "<gold>Shift+F: Зов природы (Невидимость + Плавное падение)</gold>"
+    passives: ["SPEED:0"]
+    level5-passives: ["JUMP_BOOST:1"]
+  dwarf:
+    wave: 1
+    name: "<gold><bold>Подгорный Дворф</bold></gold>"
+    icon: "GOLDEN_PICKAXE"
+    lore:
+      - "<gray>Закалённый мастер глубин.</gray>"
+      - "<green>Пассивно: Спешка I | Ур.5+: Сопротивление I</green>"
+      - "<gold>Shift+F: Каменная кожа (Поглощение II + отталкивание врагов)</gold>"
+    passives: ["HASTE:0"]
+    level5-passives: ["RESISTANCE:0"]
+  kitsune:
+    wave: 1
+    name: "<light_purple><bold>Сумеречный Лис</bold></light_purple>"
+    icon: "SWEET_BERRIES"
+    lore:
+      - "<gray>Мистический дух сумеречных лесов.</gray>"
+      - "<green>Пассивно: Ночное зрение | Ур.5+: Скорость II</green>"
+      - "<gold>Shift+F: Сумеречный рывок (телепорт-рывок + Огнестойкость)</gold>"
+    passives: ["NIGHT_VISION:0"]
+    level5-passives: ["SPEED:1"]
+  demon:
+    wave: 1
+    name: "<dark_red><bold>Теневой Демон</bold></dark_red>"
+    icon: "BLAZE_POWDER"
+    lore:
+      - "<gray>Повелитель пламени и тени.</gray>"
+      - "<green>Пассивно: Огнестойкость | Ур.5+: Сила I</green>"
+      - "<gold>Shift+F: Адский всплеск (Сила II + поджог врагов вокруг)</gold>"
+    passives: ["FIRE_RESISTANCE:0"]
+    level5-passives: ["STRENGTH:0"]
+
+  high_elf:
+    wave: 2
+    name: "<aqua><bold>Высший Эльф</bold></aqua>"
+    icon: "AMETHYST_SHARD"
+    lore:
+      - "<gray>Аристократ древней магии света.</gray>"
+      - "<green>Пассивно: Удача I | Ур.5+: Ночное зрение</green>"
+      - "<gold>Shift+F: Арканный щит (Поглощение II + Освещение врагов)</gold>"
+    passives: ["LUCK:0"]
+    level5-passives: ["NIGHT_VISION:0"]
+  golem:
+    wave: 2
+    name: "<gray><bold>Каменный Голем</bold></gray>"
+    icon: "IRON_BLOCK"
+    lore:
+      - "<gray>Живой монолит, созданный рунами.</gray>"
+      - "<green>Пассивно: Сопротивление I | Ур.5+: Насыщение I</green>"
+      - "<gold>Shift+F: Землетрясение (подбрасывает и оглушает врагов)</gold>"
+    passives: ["RESISTANCE:0"]
+    level5-passives: ["SATURATION:0"]
+  triton:
+    wave: 2
+    name: "<dark_aqua><bold>Морской Тритон</bold></dark_aqua>"
+    icon: "TRIDENT"
+    lore:
+      - "<gray>Владыка глубин и течений.</gray>"
+      - "<green>Пассивно: Подводное дыхание | Ур.5+: Грация дельфина</green>"
+      - "<gold>Shift+F: Приливная волна (Скорость II + Регенерация II)</gold>"
+    passives: ["WATER_BREATHING:0"]
+    level5-passives: ["DOLPHINS_GRACE:0"]
+  vampire:
+    wave: 2
+    name: "<red><bold>Древний Вампир</bold></red>"
+    icon: "REDSTONE"
+    lore:
+      - "<gray>Ночной охотник алой луны.</gray>"
+      - "<green>Пассивно: Ночное зрение | Ур.5+: Скорость I</green>"
+      - "<gold>Shift+F: Жажда крови (вытягивает здоровье из врагов вокруг)</gold>"
+    passives: ["NIGHT_VISION:0"]
+    level5-passives: ["SPEED:0"]
+  werewolf:
+    wave: 2
+    name: "<yellow><bold>Оборотень</bold></yellow>"
+    icon: "BONE"
+    lore:
+      - "<gray>Свирепый зверь полнолуния.</gray>"
+      - "<green>Пассивно: Скорость I | Ур.5+: Сила I</green>"
+      - "<gold>Shift+F: Звериный натиск (рывок + Сила II и Прыгучесть II)</gold>"
+    passives: ["SPEED:0"]
+    level5-passives: ["STRENGTH:0"]
+
+  dragonborn:
+    wave: 3
+    name: "<gold><bold>Драконид</bold></gold>"
+    icon: "DRAGON_BREATH"
+    lore:
+      - "<gray>Наследник древних огненных драконов.</gray>"
+      - "<green>Пассивно: Огнестойкость | Ур.5+: Сопротивление I</green>"
+      - "<gold>Shift+F: Дыхание дракона (огненный конус перед собой)</gold>"
+    passives: ["FIRE_RESISTANCE:0"]
+    level5-passives: ["RESISTANCE:0"]
+  fairy:
+    wave: 3
+    name: "<light_purple><bold>Фея Света</bold></light_purple>"
+    icon: "GLOWSTONE_DUST"
+    lore:
+      - "<gray>Хранительница волшебных полян.</gray>"
+      - "<green>Пассивно: Плавное падение | Ур.5+: Регенерация I</green>"
+      - "<gold>Shift+F: Сияние жизни (исцеляет вас и союзников рядом)</gold>"
+    passives: ["SLOW_FALLING:0"]
+    level5-passives: ["REGENERATION:0"]
+  necromancer:
+    wave: 3
+    name: "<dark_purple><bold>Некромант</bold></dark_purple>"
+    icon: "WITHER_SKELETON_SKULL"
+    lore:
+      - "<gray>Повелитель душ и тёмных ритуалов.</gray>"
+      - "<green>Пассивно: Ночное зрение | Ур.5+: Огнестойкость</green>"
+      - "<gold>Shift+F: Проклятие тьмы (Иссушение и Замедление врагов рядом)</gold>"
+    passives: ["NIGHT_VISION:0"]
+    level5-passives: ["FIRE_RESISTANCE:0"]

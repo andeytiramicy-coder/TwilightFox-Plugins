@@ -1,0 +1,29 @@
+name: TwilightResourceWorld
+version: 1.0.0
+main: ru.twilightfox.resworld.TwilightResourceWorldPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Отдельный ресурсный мир 10000x10000 с вайпом
+
+commands:
+  resource:
+    description: Телепортация в ресурсный мир
+    aliases: [res]
+    usage: /resource
+    permission: twilightresworld.use
+  rtp:
+    description: Случайная телепортация в ресурсном мире
+    usage: /rtp
+    permission: twilightresworld.use
+  resworld:
+    description: Управление ресурсным миром
+    usage: /resworld <reset|info|reload>
+    permission: twilightresworld.admin
+
+permissions:
+  twilightresworld.use:
+    description: Доступ к телепортации в ресурсный мир
+    default: true
+  twilightresworld.admin:
+    description: Управление и сброс ресурсного мира
+    default: op

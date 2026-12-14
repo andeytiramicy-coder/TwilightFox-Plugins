@@ -1,0 +1,16 @@
+name: TwilightEvents
+version: 1.0.0
+main: ru.twilightfox.events.TwilightEventsPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: 6 автоматических и ручных ивентов сервера TwilightFox
+
+commands:
+  twevent:
+    description: Управление ивентами TwilightFox
+    usage: /twevent <start <тип>|stop|setkoth|info|reload>
+    permission: twilightevents.admin
+
+permissions:
+  twilightevents.admin:
+    default: op

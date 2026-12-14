@@ -1,0 +1,151 @@
+main-menu-title: "<gradient:#ff8800:#aa55ff><bold>✦ Меню сервера TwilightFox</bold></gradient>"
+recipes-menu-title: "<gold><bold>✦ Энциклопедия крафтов TwilightFox</bold></gold>"
+
+compass:
+  enabled: true
+  give-on-first-join: true
+  slot: 8
+  name: "<gradient:#ff8800:#aa55ff><bold>✦ Компас Сумерек</bold></gradient>"
+  lore:
+    - "<gray>Единый навигатор по миру TwilightFox</gray>"
+    - "<yellow>Нажмите ПКМ, чтобы открыть меню</yellow>"
+
+sections:
+  races:
+    slot: 11
+    icon: "TOTEM_OF_UNDYING"
+    name: "<light_purple><bold>✦ Расы и способности</bold></light_purple>"
+    command: "race"
+    lore:
+      - "<gray>Поэтапное открытие 28+ уникальных рас,</gray>"
+      - "<gray>пассивные особенности и навык на Shift + F</gray>"
+      - "<yellow>Нажмите, чтобы открыть выбор расы</yellow>"
+  artifacts:
+    slot: 12
+    icon: "NETHERITE_UPGRADE_SMITHING_TEMPLATE"
+    name: "<dark_purple><bold>❖ Реликвии и Артефакты</bold></dark_purple>"
+    command: "artifacts"
+    lore:
+      - "<gray>Уникальные реликвии с настраиваемыми</gray>"
+      - "<gray>атрибутами, бонусами и эффектами</gray>"
+      - "<yellow>Нажмите, чтобы открыть каталог артефактов</yellow>"
+  brewery:
+    slot: 14
+    icon: "BREWING_STAND"
+    name: "<gold><bold>🍺 Таверна и Brewery</bold></gold>"
+    command: "brewery"
+    lore:
+      - "<gray>Авторские напитки, интерактивная варка</gray>"
+      - "<gray>в котле и выдержка в бочках</gray>"
+      - "<yellow>Нажмите, чтобы открыть книгу рецептов</yellow>"
+  professions:
+    slot: 13
+    icon: "ANVIL"
+    name: "<gold><bold>⚒ Ремёсла и закалка</bold></gold>"
+    command: "prof"
+    lore:
+      - "<gray>Кузнечное дело (/forge), Зельеварение</gray>"
+      - "<gray>и Стол кастомных чар (/enchantcustom)</gray>"
+      - "<yellow>Нажмите, чтобы посмотреть прогресс</yellow>"
+  enchanting:
+    slot: 15
+    icon: "ENCHANTING_TABLE"
+    name: "<aqua><bold>✧ Магический стол чар</bold></aqua>"
+    command: "enchantcustom"
+    lore:
+      - "<gray>Вампиризм, Автоплавка, Дровосек,</gray>"
+      - "<gray>Скороход и Огненный щит</gray>"
+      - "<yellow>Нажмите, чтобы открыть стол чар</yellow>"
+  shop:
+    slot: 20
+    icon: "EMERALD"
+    name: "<green><bold>⛃ Магазин сервера</bold></green>"
+    command: "shop"
+    lore:
+      - "<gray>Покупка и продажа ресурсов,</gray>"
+      - "<gray>блоков, фермерской еды и артефактов</gray>"
+      - "<yellow>Нажмите, чтобы открыть магазин</yellow>"
+  resworld:
+    slot: 22
+    icon: "DIAMOND_PICKAXE"
+    name: "<yellow><bold>⛏ Ресурсный мир (10k × 10k)</bold></yellow>"
+    command: "resource"
+    lore:
+      - "<gray>Отдельный мир 10 000 × 10 000 блоков</gray>"
+      - "<gray>для безопасной добычи ресурсов и руд</gray>"
+      - "<gray>Регулярный вайп без затрагивания основного мира</gray>"
+      - "<yellow>Нажмите для телепортации в ресурсный мир</yellow>"
+  events:
+    slot: 24
+    icon: "DRAGON_HEAD"
+    name: "<red><bold>☠ Ивенты TwilightFox</bold></red>"
+    command: "twevent info"
+    lore:
+      - "<gray>Метеоритный дождь, Царь горы,</gray>"
+      - "<gray>Охота на Босса, Золотая лихорадка и др.</gray>"
+      - "<yellow>Нажмите, чтобы узнать статус ивента</yellow>"
+  recipes:
+    slot: 31
+    icon: "KNOWLEDGE_BOOK"
+    name: "<gold><bold>📖 Энциклопедия крафтов</bold></gold>"
+    command: "recipes"
+    lore:
+      - "<gray>Схемы создания невидимых рамок,</gray>"
+      - "<gray>блоков света, Кристалла расы и 3D-мебели</gray>"
+      - "<yellow>Нажмите, чтобы открыть справочник</yellow>"
+
+recipes-guide:
+  invis_frame:
+    slot: 10
+    icon: "ITEM_FRAME"
+    name: "<aqua><bold>Невидимая рамка</bold></aqua>"
+    lore:
+      - "<gray>Рецепт в верстаке:</gray>"
+      - "<white>[Стекло] [Стекло] [Стекло]</white>"
+      - "<white>[Стекло] [Рамка ] [Стекло]</white>"
+      - "<white>[Стекло] [Стекло] [Стекло]</white>"
+  light_block:
+    slot: 11
+    icon: "LIGHT"
+    name: "<yellow><bold>Блок света (ур. 15)</bold></yellow>"
+    lore:
+      - "<gray>Рецепт в верстаке:</gray>"
+      - "<white>[Стекло  ] [Факел   ] [Стекло  ]</white>"
+      - "<white>[Светопыль] [Светопыль] [Светопыль]</white>"
+      - "<white>[Стекло  ] [Факел   ] [Стекло  ]</white>"
+  race_crystal:
+    slot: 12
+    icon: "NETHER_STAR"
+    name: "<light_purple><bold>Кристалл смены расы</bold></light_purple>"
+    lore:
+      - "<gray>Рецепт в верстаке:</gray>"
+      - "<white>[Алм.блок] [Звезда Незера] [Алм.блок]</white>"
+      - "<white>[Незерит ] [Тотем бессм. ] [Незерит ]</white>"
+      - "<white>[Алм.блок] [Осколок эха  ] [Алм.блок]</white>"
+  wooden_chair:
+    slot: 14
+    icon: "OAK_STAIRS"
+    name: "<gold><bold>3D: Деревянный стул</bold></gold>"
+    lore:
+      - "<gray>Рецепт в верстаке:</gray>"
+      - "<white>[Доски] [     ] [     ]</white>"
+      - "<white>[Доски] [Доски] [Доски]</white>"
+      - "<white>[Палка] [     ] [Палка]</white>"
+  dining_table:
+    slot: 15
+    icon: "DARK_OAK_PRESSURE_PLATE"
+    name: "<gold><bold>3D: Обеденный стол</bold></gold>"
+    lore:
+      - "<gray>Рецепт в верстаке:</gray>"
+      - "<white>[Тёмн.доски] [Тёмн.доски] [Тёмн.доски]</white>"
+      - "<white>[          ] [Палка     ] [          ]</white>"
+      - "<white>[          ] [Палка     ] [          ]</white>"
+  fox_throne:
+    slot: 16
+    icon: "CRIMSON_STAIRS"
+    name: "<gradient:#ff8800:#aa55ff><bold>3D: Трон Сумеречного Лиса</bold></gradient>"
+    lore:
+      - "<gray>Рецепт в верстаке:</gray>"
+      - "<white>[Золотой блок] [            ] [Золотой блок]</white>"
+      - "<white>[Золотой блок] [Багр. доски ] [Золотой блок]</white>"
+      - "<white>[Незер. лом  ] [            ] [Незер. лом  ]</white>"

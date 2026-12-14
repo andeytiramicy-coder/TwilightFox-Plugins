@@ -1,0 +1,26 @@
+name: TwilightShop
+version: 1.0.0
+main: ru.twilightfox.shop.TwilightShopPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Экономика и GUI-магазин сервера TwilightFox
+
+commands:
+  shop:
+    description: Открыть магазин сервера
+    usage: /shop
+  balance:
+    description: Проверить баланс
+    aliases: [bal, money]
+    usage: /balance [игрок]
+  pay:
+    description: Перевести монеты игроку
+    usage: /pay <игрок> <сумма>
+  eco:
+    description: Управление экономикой
+    usage: /eco <give|take|set> <игрок> <сумма>
+    permission: twilightshop.admin
+
+permissions:
+  twilightshop.admin:
+    default: op

@@ -1,0 +1,119 @@
+# Шаблон групп и прав LuckPerms для проекта TwilightFox
+# Генерируется и применяется через /twilighthub lpapply или /twilighthub lpexport
+
+groups:
+  default:
+    weight: 10
+    prefix: "&7[Игрок] "
+    parents: []
+    permissions:
+      - twilighthub.use
+      - twilightraces.use
+      - twilightraces.skill
+      - twilightprof.use
+      - twilightprof.forge
+      - twilightprof.brew
+      - twilightprof.enchant
+      - twilightbrewery.use
+      - twilightbrewery.drink
+      - twilightartifacts.use
+      - twilightresource.rtp
+      - twilightcrafts.use
+      - twilightfurniture.use
+      - twilightfurniture.limit.15
+      - twilightshop.use
+      - essentials.spawn
+      - essentials.home
+      - essentials.sethome.multiple.default
+
+  fox:
+    weight: 20
+    prefix: "&6[Fox] "
+    parents:
+      - default
+    permissions:
+      - twilightfurniture.limit.30
+      - twilightresource.cooldown.reduced
+      - twilightbrewery.custom_recipes
+      - essentials.sethome.multiple.fox
+      - essentials.workbench
+
+  shadow:
+    weight: 30
+    prefix: "&5[Shadow] "
+    parents:
+      - fox
+    permissions:
+      - twilightfurniture.limit.50
+      - twilightartifacts.slots.2
+      - twilightprof.bonus_xp.10
+      - essentials.sethome.multiple.shadow
+      - essentials.enderchest
+
+  twilight:
+    weight: 40
+    prefix: "&#C227F5[Twilight] "
+    parents:
+      - shadow
+    permissions:
+      - twilightfurniture.limit.80
+      - twilightartifacts.slots.3
+      - twilightprof.bonus_xp.20
+      - twilightraces.cooldown.reduced
+      - essentials.sethome.multiple.twilight
+      - essentials.fly.safelogin
+
+  legend:
+    weight: 50
+    prefix: "<gradient:#ff8800:#aa55ff>[Legend]</gradient> "
+    parents:
+      - twilight
+    permissions:
+      - twilightfurniture.limit.150
+      - twilightartifacts.slots.4
+      - twilightprof.bonus_xp.30
+      - twilightbrewery.instant_quality
+      - essentials.sethome.multiple.legend
+      - essentials.repair
+
+  helper:
+    weight: 70
+    prefix: "&b[Helper] "
+    parents:
+      - default
+    permissions:
+      - twilighthub.staff
+      - essentials.mute
+      - essentials.kick
+      - essentials.vanish
+
+  moder:
+    weight: 80
+    prefix: "&9[Moder] "
+    parents:
+      - helper
+    permissions:
+      - twilightresource.bypass
+      - twilightevents.info
+      - essentials.ban
+      - essentials.tempban
+      - essentials.tp
+
+  admin:
+    weight: 100
+    prefix: "&c[Admin] "
+    parents:
+      - moder
+      - legend
+    permissions:
+      - twilighthub.admin
+      - twilightraces.admin
+      - twilightprof.admin
+      - twilightbrewery.admin
+      - twilightartifacts.admin
+      - twilightresource.admin
+      - twilightcrafts.admin
+      - twilightfurniture.admin
+      - twilightevents.admin
+      - twilightshop.admin
+      - luckperms.*

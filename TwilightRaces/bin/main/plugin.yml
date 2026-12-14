@@ -1,0 +1,15 @@
+name: TwilightRaces
+version: 1.0.0
+main: ru.twilightfox.races.TwilightRacesPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Система рас сервера TwilightFox
+
+commands:
+  race:
+    description: Меню и управление расами
+    usage: /race [gui [игрок]|info|reload]
+
+permissions:
+  twilightraces.admin:
+    default: op

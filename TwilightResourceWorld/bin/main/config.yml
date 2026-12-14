@@ -1,0 +1,5 @@
+world-name: "resource_world"
+border-size: 10000
+rtp-radius: 4500
+rtp-cooldown-seconds: 30
+wipe-notice: "<gold>✦ Ресурсный мир (10 000 × 10 000). Вайп мира проводится каждое воскресенье!</gold>"

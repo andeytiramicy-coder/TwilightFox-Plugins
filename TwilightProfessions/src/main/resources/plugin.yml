@@ -1,0 +1,21 @@
+name: TwilightProfessions
+version: 1.0.0
+main: ru.twilightfox.professions.TwilightProfessionsPlugin
+api-version: "1.21"
+authors: ["TwilightFox"]
+description: Кузнечное дело, расширенное зельеварение и кастомное зачарование
+
+commands:
+  prof:
+    description: Меню и статистика ремёсел
+    usage: /prof [reload]
+  forge:
+    description: Закалить предмет в кузнечном деле
+    usage: /forge
+  enchantcustom:
+    description: Открыть стол кастомного зачарования
+    usage: /enchantcustom
+
+permissions:
+  twilightprofessions.admin:
+    default: op
