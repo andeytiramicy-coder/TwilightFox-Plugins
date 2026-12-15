@@ -30,11 +30,9 @@ reports/
 tasks.txt
 PROJECT_CONTEXT.txt
 *.zip
+*.uid
 *.bak
 *.db
-node_modules/
-run.log
-*.uid
 all_code.txt
 ALL_CODE.txt
 study_code.txt

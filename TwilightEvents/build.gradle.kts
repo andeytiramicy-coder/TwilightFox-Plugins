@@ -6,12 +6,12 @@ group = "ru.twilightfox"
 version = "1.0.0"
 
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(25))
+    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
 }
 
 repositories {
     mavenCentral()
-    maven("https://papermc.io")
+    maven("https://repo.papermc.io/repository/maven-public/")
 }
 
 dependencies {
