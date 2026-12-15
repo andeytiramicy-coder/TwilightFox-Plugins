@@ -1,9 +1,9 @@
 # TwilightFox-Plugins — Modular 10-Plugin RPG & 3D Action Ecosystem
 
-![Java 21](https://shields.io)
-![PaperMC 1.21+](https://shields.io)
-![Suite Architecture](https://shields.io)
-![Build Automation](https://shields.io)
+![Java 21](https://img.shields.io/badge/TwilightFox-Plugins-active-2EA043)
+![PaperMC 1.21+](https://img.shields.io/badge/TwilightFox-Plugins-active-2EA043)
+![Suite Architecture](https://img.shields.io/badge/TwilightFox-Plugins-active-2EA043)
+![Build Automation](https://img.shields.io/badge/TwilightFox-Plugins-active-2EA043)
 
 > **Cohesive, event-driven 10-plugin RPG and 3D action suite engineered for PaperMC 1.21+ on Java 21.** Unifies custom combat physics, playable races, relics, professions, custom crafting, server economies, dynamic world events, and automated resource realms around a central core API and single-command Python build orchestrator.
 
@@ -72,7 +72,8 @@ python build_all.py --clean
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com
+git clone https://github.com/andeytiramicy-coder/TwilightFox-Plugins.git
+
 cd TwilightFox-Plugins
 
 # 2. Compile all 10 plugins via the Python orchestrator
